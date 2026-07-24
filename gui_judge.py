@@ -22,7 +22,18 @@ class AutoJudgeApp:
     def __init__(self, root):
         self.root = root
         self.root.title("Auto Judge System - EdTech & Competitive Programming")
-        self.root.geometry("850x600")
+        self.root.geometry("850x650")
+        self.root.configure(padx=10, pady=10)
+
+        # --- Tiêu đề & Thông tin Tác giả ---
+        header_frame = ttk.Frame(self.root)
+        header_frame.pack(fill="x", pady=(0, 10))
+        
+        lbl_title = ttk.Label(header_frame, text="🤖 HỆ THỐNG CHẤM BÀI TỰ ĐỘNG (AUTO JUDGE)", font=("Arial", 12, "bold"))
+        lbl_title.pack(anchor="w")
+        
+        lbl_author = ttk.Label(header_frame, text="Developed by Đinh Tuấn Minh", font=("Arial", 9, "italic"), foreground="gray")
+        lbl_author.pack(anchor="w")
         self.root.configure(padx=10, pady=10)
 
         # Biến lưu trữ đường dẫn
